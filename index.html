@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smile Dent | Stomatologiya klinikasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<header class="navbar">
+    <a href="#" class="logo">🦷 Smile<span>Dent</span></a>
+
+    <nav>
+        <a href="#bosh-sahifa">Bosh sahifa</a>
+        <a href="#xizmatlar">Xizmatlar</a>
+        <a href="#shifokorlar">Shifokorlar</a>
+        <a href="#narxlar">Narxlar</a>
+        <a href="#aloqa">Aloqa</a>
+    </nav>
+
+    <a href="#qabul" class="nav-button">Qabulga yozilish</a>
+</header>
+
+ 
+<section class="hero" id="bosh-sahifa">
+    <div class="hero-content">
+        <span class="hero-label">SIZNING TABASSUMINGIZ — BIZNING G'AMXO'RLIGIMIZ</span>
+
+        <h1>Chiroyli tabassum <span>shu yerdan boshlanadi!</span></h1>
+
+        <p>
+            SmileDent klinikasida zamonaviy texnologiyalar,
+            malakali mutaxassislar va sifatli stomatologik
+            xizmatlar sizni kutmoqda.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#qabul" class="hero-button">Qabulga yozilish →</a>
+            <a href="#xizmatlar" class="secondary-button">Xizmatlarimiz</a>
+        </div>
+
+        <div class="hero-info">
+            <div>
+                <strong>5+</strong>
+                <span>Yillik tajriba</span>
+            </div>
+            <div>
+                <strong>1000+</strong>
+                <span>Mamnun bemorlar</span>
+            </div>
+            <div>
+                <strong>100%</strong>
+                <span>E'tibor va g'amxo'rlik</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="tooth-circle">
+            <span>🦷</span>
+        </div>
+        <div class="hero-badge">
+            <span></span> Sog'lom tabassum
+        </div>
+    </div>
+</section>
+
+
+    
+<section class="services" id="xizmatlar">
+    <div class="section-heading">
+        <span class="hero-label">BIZNING XIZMATLARIMIZ</span>
+        <h2>Siz uchun sifatli stomatologik xizmatlar</h2>
+        <p>Tabassumingiz uchun barcha zarur xizmatlar bir joyda.</p>
+    </div>
+
+    <div class="service-grid">
+        <div class="service-card">
+            <div class="service-icon">🦷</div>
+            <h3>Tishlarni davolash</h3>
+            <p>Karies va boshqa tish muammolarini davolash.</p>
+            <strong>150 000 so'mdan</strong>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">✨</div>
+            <h3>Tishlarni oqartirish</h3>
+            <p>Tabassumingizni yanada yorqin qilish xizmati.</p>
+            <strong>500 000 so'mdan</strong>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">😁</div>
+            <h3>Breket o'rnatish</h3>
+            <p>Tishlar holatini to'g'rilashga yordam beruvchi xizmat.</p>
+            <strong>2 000 000 so'mdan</strong>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🪥</div>
+            <h3>Professional tozalash</h3>
+            <p>Tish yuzasidagi qoldiqlarni professional tozalash.</p>
+            <strong>250 000 so'mdan</strong>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🩺</div>
+            <h3>Stomatolog ko'rigi</h3>
+            <p>Tishlar holatini tekshirish va tavsiyalar olish.</p>
+            <strong>100 000 so'mdan</strong>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🦷</div>
+            <h3>Implantatsiya</h3>
+            <p>Tish yo'qotilganda tiklash usullarini ko'rib chiqish.</p>
+            <strong>3 000 000 so'mdan</strong>
+        </div>
+    </div>
+</section>
+
+
+    <h2>Biz bilan bog'laning</h2>
+
+    <p>Telefon: +998 77 427 81 00</p>
+
+<section class="appointment" id="qabul">
+    <div class="appointment-info">
+        <span class="hero-label">ONLAYN QABUL</span>
+        <h2>Tabassumingizga g'amxo'rlik qilishni bugun boshlang!</h2>
+        <p>
+            Formani to'ldiring. Siz bilan bog'lanib,
+            qabul vaqtini kelishib olamiz.
+        </p>
+
+        <div class="appointment-benefit">✓ Malakali mutaxassislar</div>
+        <div class="appointment-benefit">✓ Zamonaviy xizmatlar</div>
+        <div class="appointment-benefit">✓ Bemorlar uchun qulay muhit</div>
+    </div>
+
+  <form
+    class="appointment-form"
+    id="appointmentForm"
+    name="qabul"
+    method="POST"
+    data-netlify="true"
+    action="/rahmat.html"
+>
+    <input type="hidden" name="form-name" value="qabul">
+        <h3>Qabulga yozilish</h3>
+
+        <label for="patientName">Ism va familiyangiz</label>
+        <input
+            type="text"
+            id="patientName"
+            placeholder="Ismingizni kiriting"
+            required
+        >
+
+        <label for="patientPhone">Telefon raqamingiz</label>
+        <input
+            type="tel"
+            id="patientPhone"
+            placeholder="+998 90 123 45 67"
+            pattern="[+]?[0-9 ()-]{9,20}"
+            required
+        >
+
+        <label for="patientService">Xizmat turini tanlang</label>
+        <select id="patientService" required>
+            <option value="">Xizmatni tanlang</option>
+            <option>Tishlarni davolash</option>
+            <option>Tishlarni oqartirish</option>
+            <option>Breket o'rnatish</option>
+            <option>Professional tozalash</option>
+            <option>Stomatolog ko'rigi</option>
+            <option>Implantatsiya</option>
+        </select>
+
+        <label for="appointmentDate">Qabul sanasi</label>
+        <input type="date" id="appointmentDate" required>
+
+        <button type="submit" class="submit-button">
+            So'rov yuborish →
+        </button>
+
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+    </form>
+</section>
+<script src="script.js"></script>
+
+<section class="doctors" id="shifokorlar">
+    <div class="section-heading">
+        <span class="hero-label">BIZNING JAMOA</span>
+        <h2>Malakali shifokorlarimiz, Ishonchli stomatologiyalarimiz</h2>
+        <p>Sog'lom tabassumingiz uchun professional jamoa.</p>
+    </div>
+
+    <div class="doctor-grid">
+
+        <div class="doctor-card">
+            <img
+                
+<img src="images/shifokor1.avif" alt="Stomatolog shifokor">
+
+<img src="images/shifokor2.jpg" alt="Ortodont shifokor">
+
+<img src="images/shifokor3.jpg" alt="Stomatolog shifokor">
+
+            >
+            <div class="doctor-info">
+                <h3>Dr. Madina Karimova</h3>
+                <p>Terapevt-stomatolog</p>
+                <h3>Dr. Azizbek Aliyev</h3>
+                <p>Ortodont</p>
+                <h3>Dr. Alisher Rahimov </h3>
+                <p>Jarroh-stomatolog</p>
+                <span>✦ Tish doktorlari</span>
+            </div>
+        </div>
+
+        <div class="doctor-card">
+            <img
+               
+<img src="images/klinika.avif" alt=>
+
+<img src="images/klinika2.avif" alt=>
+
+<img src="images/klinika3.avif" alt=>
+
+            >
+            <div class="Stomotologiya info">
+                <h3>Safiya dent clinic</h3>
+               <h3>asnan Dental clinic</h3>
+               <h3>Humoyun.dental</h3>
+                 <span>✦ Ishonchli stomatologiyalarimiz</span>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+<section class="prices" id="narxlar">
+    <div class="section-heading">
+        <span class="hero-label">XIZMATLAR NARXI</span>
+        <h2>Hamyonbop narxlar</h2>
+        <p>Quyidagi narxlar o'quv loyihasi uchun namunaviy.</p>
+    </div>
+
+    <div class="price-list">
+        <div class="price-item">
+            <div>
+                <h3>Stomatolog ko'rigi</h3>
+                <p>Dastlabki tekshiruv</p>
+            </div>
+            <strong>100 000 so'm</strong>
+        </div>
+
+        <div class="price-item">
+            <div>
+                <h3>Tishlarni davolash</h3>
+                <p>Kariesni davolash</p>
+            </div>
+            <strong>150 000 so'mdan</strong>
+        </div>
+
+        <div class="price-item">
+            <div>
+                <h3>Professional tozalash</h3>
+                <p>Tishlarni professional tozalash</p>
+            </div>
+            <strong>250 000 so'mdan</strong>
+        </div>
+
+        <div class="price-item">
+            <div>
+                <h3>Tishlarni oqartirish</h3>
+                <p>Estetik stomatologiya xizmati</p>
+            </div>
+            <strong>500 000 so'mdan</strong>
+        </div>
+
+        <div class="price-item">
+            <div>
+                <h3>Implantatsiya</h3>
+                <p>Individual konsultatsiya asosida</p>
+            </div>
+            <strong>3 000 000 so'mdan</strong>
+        </div>
+    </div>
+
+    <p class="price-note">
+        Yakuniy narx ko'rik va davolash rejasiga qarab belgilanadi.
+    </p>
+</section>
+
+<section class="contact" id="aloqa">
+    <div class="section-heading">
+        <span class="hero-label">BIZ BILAN BOG'LANING</span>
+        <h2>Biz sizni kutamiz!</h2>
+        <p>Savollaringiz bormi? Biz bilan bog'laning.</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <h3>Manzilimiz</h3>
+            <p>Andijon shahar, cho'lpon shox ko'cha 37-uy </p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <h3>Telefon</h3>
+            <p><a href="tel:+998901234567">+998 77 427 81 00</a></p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">🕒</div>
+            <h3>Ish vaqtimiz</h3>
+            <p>Dushanba – Shanba</p>
+            <p>09:00 – 18:00</p>
+        </div>
+
+    </div>
+
+    <div class="contact-cta">
+        <div>
+            <h3>Tabassumingizni bizga ishoning!</h3>
+            <p>Qabul vaqtini kelishish uchun quyidagi tugmani bosing.</p>
+        </div>
+
+        <a href="#qabul" class="hero-button">Qabulga yozilish →</a>
+    </div>
+</section>
+
+<footer class="footer">
+    <a href="#bosh-sahifa" class="logo">🦷 Smile<span>Dent</span></a>
+
+    <p>Sog'lom tabassum — bizning maqsadimiz!</p>
+
+    <div class="footer-links">
+        <a href="#bosh-sahifa">Bosh sahifa</a>
+        <a href="#xizmatlar">Xizmatlar</a>
+        <a href="#shifokorlar">Shifokorlar</a>
+        <a href="#narxlar">Narxlar</a>
+        <a href="#aloqa">Aloqa</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 SmileDent. Barcha huquqlar himoyalangan.
+    </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,837 @@
+
+/* 1. Butun sayt uchun asosiy dizayn */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    color: #243447;
+    line-height: 1.7;
+}
+
+/* 2. Asosiy sarlavha */
+h1 {
+    background: linear-gradient(135deg, #087eae, #20b8b0);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin: -40px -20px 25px;
+    font-size: 32px;
+    border-radius: 0 0 25px 25px;
+}
+
+/* 3. Birinchi matn */
+body > p {
+    text-align: center;
+    font-size: 18px;
+    color: #087eae;
+    font-weight: bold;
+}
+
+/* 4. Bo'lim sarlavhalari */
+h2 {
+    color: #087eae;
+    text-align: center;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+/* 5. Xizmatlar ro'yxati */
+ul {
+    list-style: none;
+    padding: 0;
+    max-width: 800px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* 6. Har bir xizmat kartochkasi */
+li {
+    background-color: white;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 80, 120, 0.08);
+    border-left: 5px solid #20b8b0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* 7. Sichqoncha olib borilganda */
+li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 80, 120, 0.15);
+}
+
+/* 8. Telefon va aloqa qismi */
+body > p:last-child {
+    background-color: white;
+    padding: 18px;
+    border-radius: 12px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* 9. Telefon ekranlariga moslashtirish */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    ul {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 25px 15px;
+    }
+}
+
+/* Yuqori menyu */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: white;
+    padding: 18px 30px;
+    margin: -40px -20px 35px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+    position: relative;
+}
+
+/* Klinika logotipi */
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #087eae;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #20b8b0;
+}
+
+/* Menyu havolalari */
+.navbar nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #243447;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.navbar nav a:hover {
+    color: #20b8b0;
+}
+
+/* Qabul tugmasi */
+.nav-button {
+    background-color: #087eae;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.nav-button:hover {
+    background-color: #06658b;
+}
+
+/* Menyu telefon ekraniga ham mos bo'lsin */
+@media (max-width: 850px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: -25px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+    }
+}
+
+/* Bosh sahifa */
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 35px;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 45px 10px 60px;
+}
+
+.hero-label {
+    display: inline-block;
+    color: #087eae;
+    background: #dff7f6;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    background: none;
+    color: #20364a;
+    text-align: left;
+    font-size: clamp(32px, 4vw, 50px);
+    line-height: 1.2;
+    padding: 0;
+    margin: 22px 0;
+    border-radius: 0;
+}
+
+.hero h1 span {
+    display: block;
+    color: #079eaa;
+}
+
+.hero-content > p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 540px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.hero-button,
+.secondary-button {
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 9px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.hero-button {
+    background: #087eae;
+    color: white;
+}
+
+.hero-button:hover {
+    background: #06658b;
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+    background: white;
+    color: #087eae;
+    border: 1px solid #b9dfe9;
+}
+
+.hero-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.hero-info div {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-info strong {
+    color: #087eae;
+    font-size: 22px;
+}
+
+.hero-info span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.hero-visual {
+    min-height: 350px;
+    background: linear-gradient(145deg, #d8f6f5, #e7f2ff);
+    border-radius: 45% 45% 25px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.tooth-circle {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 20px 50px rgba(8, 126, 174, 0.12);
+}
+
+.tooth-circle span {
+    font-size: 115px;
+}
+
+.hero-badge {
+    position: absolute;
+    bottom: 28px;
+    right: -10px;
+    background: white;
+    color: #087eae;
+    padding: 14px 18px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 60, 100, 0.1);
+    font-weight: bold;
+}
+
+.hero-badge span {
+    color: #20b8b0;
+}
+
+/* Telefon ekranlari */
+@media (max-width: 700px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 20px;
+    }
+
+    .hero-visual {
+        min-height: 260px;
+    }
+
+    .tooth-circle {
+        width: 170px;
+        height: 170px;
+    }
+
+    .tooth-circle span {
+        font-size: 90px;
+    }
+
+    .hero-badge {
+        right: 5px;
+    }
+}
+
+/* Xizmatlar bo'limi */
+.services {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 55px 10px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    line-height: 1.3;
+    margin: 18px 0 10px;
+}
+
+.section-heading p {
+    color: #64748b;
+}
+
+/* Xizmatlar kartochkalari */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.service-card {
+    background: white;
+    border: 1px solid #e3eef4;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0, 80, 120, 0.05);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 80, 120, 0.12);
+}
+
+.service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background: #e4f8f7;
+    border-radius: 15px;
+    font-size: 30px;
+}
+
+.service-card h3 {
+    color: #20364a;
+    font-size: 19px;
+    margin: 18px 0 8px;
+}
+
+.service-card p {
+    color: #64748b;
+    font-size: 14px;
+    min-height: 65px;
+}
+
+.service-card strong {
+    color: #087eae;
+    font-size: 15px;
+}
+
+/* Planshet va telefonlar */
+@media (max-width: 850px) {
+    .service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+}
+
+/* Qabulga yozilish bo'limi */
+.appointment {
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 45px;
+    background: linear-gradient(135deg, #e6f8f8, #edf4ff);
+    border-radius: 25px;
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.appointment-info h2 {
+    text-align: left;
+    font-size: 34px;
+    line-height: 1.3;
+    color: #20364a;
+}
+
+.appointment-info > p {
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.appointment-benefit {
+    color: #087eae;
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+.appointment-form {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 80, 120, 0.08);
+}
+
+.appointment-form h3 {
+    font-size: 25px;
+    color: #20364a;
+    margin-top: 0;
+}
+
+.appointment-form label {
+    display: block;
+    margin: 15px 0 6px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #34495e;
+}
+
+.appointment-form input,
+.appointment-form select {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d8e4ec;
+    border-radius: 9px;
+    background: #fff;
+    font: inherit;
+    color: #243447;
+}
+
+.appointment-form input:focus,
+.appointment-form select:focus {
+    outline: 2px solid #20b8b0;
+    border-color: #20b8b0;
+}
+
+.submit-button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    background: #087eae;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background: #06658b;
+}
+
+.form-message {
+    font-size: 14px;
+    color: #087eae;
+    margin-bottom: 0;
+}
+
+@media (max-width: 750px) {
+    .appointment {
+        grid-template-columns: 1fr;
+        padding: 25px;
+        margin: 25px 10px;
+        gap: 20px;
+    }
+
+    .appointment-info h2 {
+        font-size: 27px;
+    }
+
+    .appointment-form {
+        padding: 20px;
+    }
+}
+
+/* Shifokorlar bo'limi */
+.doctors {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 60px 10px;
+}
+
+.doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.doctor-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 80, 120, 0.08);
+    border: 1px solid #e3eef4;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 80, 120, 0.13);
+}
+
+.doctor-card img {
+    display: block;
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.doctor-info {
+    padding: 22px;
+}
+
+.doctor-info h3 {
+    margin: 0 0 8px;
+    color: #20364a;
+    font-size: 19px;
+}
+
+.doctor-info p {
+    color: #64748b;
+    margin: 0 0 14px;
+}
+
+.doctor-info span {
+    display: inline-block;
+    color: #087eae;
+    background: #e4f8f7;
+    border-radius: 7px;
+    padding: 8px 10px;
+    font-size: 12px;
+}
+
+@media (max-width: 850px) {
+    .doctor-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .doctor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-card img {
+        height: 300px;
+    }
+}
+
+/* Narxlar bo'limi */
+.prices {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 10px;
+}
+
+.price-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.price-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: white;
+    padding: 20px 24px;
+    border-radius: 13px;
+    border: 1px solid #e3eef4;
+    box-shadow: 0 4px 15px rgba(0, 80, 120, 0.04);
+}
+
+.price-item h3 {
+    color: #20364a;
+    font-size: 17px;
+    margin: 0 0 5px;
+}
+
+.price-item p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+.price-item strong {
+    color: #087eae;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.price-note {
+    color: #64748b;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+@media (max-width: 550px) {
+    .price-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        padding: 18px;
+    }
+
+    .price-item strong {
+        text-align: left;
+        white-space: normal;
+    }
+}
+
+/* Aloqa bo'limi */
+.contact {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 60px 10px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.contact-card {
+    text-align: center;
+    background: white;
+    padding: 28px 18px;
+    border: 1px solid #e3eef4;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 80, 120, 0.05);
+}
+
+.contact-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: #e4f8f7;
+    font-size: 27px;
+}
+
+.contact-card h3 {
+    color: #20364a;
+    margin: 10px 0;
+}
+
+.contact-card p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.contact-card a {
+    color: #087eae;
+    text-decoration: none;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+/* Qabulga chaqiruvchi qism */
+.contact-cta {
+    margin-top: 30px;
+    padding: 30px;
+    background: linear-gradient(135deg, #087eae, #20b8b0);
+    color: white;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.contact-cta h3 {
+    font-size: 23px;
+    margin: 0 0 8px;
+}
+
+.contact-cta p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+.contact-cta .hero-button {
+    background: white;
+    color: #087eae;
+    white-space: nowrap;
+}
+
+/* Saytning pastki qismi */
+.footer {
+    margin: 50px -20px -40px;
+    padding: 40px 20px 20px;
+    background: #173347;
+    color: #dceaf1;
+    text-align: center;
+}
+
+.footer .logo {
+    display: inline-block;
+    color: white;
+}
+
+.footer .logo span {
+    color: #55d6ce;
+}
+
+.footer > p {
+    color: #b9ccd7;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #55d6ce;
+}
+
+.footer .copyright {
+    border-top: 1px solid #365064;
+    padding-top: 18px;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+/* Telefon ekraniga moslash */
+@media (max-width: 750px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-cta {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .contact-cta h3 {
+        font-size: 21px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}
+
+/* Menyu doim yuqorida turadi */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Sahifa bo'ylab silliq o'tish */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Menyu bosilganda sarlavha yopilib qolmasin */
+section[id] {
+    scroll-margin-top: 100px;
+}
